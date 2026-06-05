@@ -1,0 +1,6 @@
+{
+  "name": "Consultório Odontológico",
+  "description": "Landing page moderna, responsiva e acolhedora para um consultório odontológico, com agendamento de consultas e chat de inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
